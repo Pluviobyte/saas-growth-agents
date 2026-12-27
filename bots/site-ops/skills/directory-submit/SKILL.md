@@ -17,6 +17,8 @@ description: >-
 
 候选来源：你手动整理的列表，或者别人公开的导航站清单（注意对方的许可证，只引用链接）。
 
+支持免登录 Agent API 直接提交的免费导航站示例：[RankInPublic](https://rankinpublic.xyz)（DR 55，免费免登录免验证码，直接 `POST https://rankinpublic.xyz/api/agent/submit`，文档见 `https://rankinpublic.xyz/llms.txt`）。
+
 ## 硬规则
 
 1. **跳过付费**：任何收费、加急、Premium、Featured 升级都跳过，记 `paid`。
